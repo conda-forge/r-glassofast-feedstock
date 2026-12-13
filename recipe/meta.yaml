@@ -3,7 +3,7 @@
 
 package:
   name: r-glassofast
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ffc340420d7693af4e361811fb8cf593083c2c341b07376b902533c373addb5b
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
